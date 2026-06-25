@@ -1,0 +1,62 @@
+[
+  {
+    "time": 252,
+    "profit": 797.05,
+    "carbon": 125.1
+  },
+  {
+    "time": 273,
+    "profit": 890.07,
+    "carbon": 148
+  },
+  {
+    "time": 226,
+    "profit": 752.44,
+    "carbon": 122.699
+  },
+  {
+    "time": 326,
+    "profit": 1044.53,
+    "carbon": 166.6
+  },
+  {
+    "time": 301,
+    "profit": 965.36,
+    "carbon": 154.5
+  },
+  {
+    "time": 216,
+    "profit": 707.75,
+    "carbon": 117.999
+  },
+  {
+    "time": 238,
+    "profit": 767.31,
+    "carbon": 123.299
+  },
+  {
+    "time": 270,
+    "profit": 856.45,
+    "carbon": 134.9
+  },
+  {
+    "time": 244,
+    "profit": 782.04,
+    "carbon": 128.4
+  },
+  {
+    "time": 256,
+    "profit": 826.71,
+    "carbon": 133.1
+  },
+  {
+    "time": 286,
+    "profit": 935.63,
+    "carbon": 152.7
+  },
+  {
+    "time": 244,
+    "profit": 782.14,
+    "carbon": 124.499
+  }
+]

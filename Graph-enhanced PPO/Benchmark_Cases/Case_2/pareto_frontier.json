@@ -1,0 +1,97 @@
+[
+  {
+    "time": 447,
+    "profit": 1728.71,
+    "carbon": 136.6
+  },
+  {
+    "time": 462,
+    "profit": 1743.24,
+    "carbon": 140.2
+  },
+  {
+    "time": 436,
+    "profit": 1709.13,
+    "carbon": 130.499
+  },
+  {
+    "time": 440,
+    "profit": 1673.79,
+    "carbon": 131.099
+  },
+  {
+    "time": 524,
+    "profit": 1996.65,
+    "carbon": 155.6
+  },
+  {
+    "time": 425,
+    "profit": 1599.35,
+    "carbon": 129.399
+  },
+  {
+    "time": 462,
+    "profit": 1803.14,
+    "carbon": 138.299
+  },
+  {
+    "time": 496,
+    "profit": 1917.46,
+    "carbon": 150.2
+  },
+  {
+    "time": 437,
+    "profit": 1649.22,
+    "carbon": 132.399
+  },
+  {
+    "time": 483,
+    "profit": 1857.81,
+    "carbon": 144.999
+  },
+  {
+    "time": 478,
+    "profit": 1847.96,
+    "carbon": 141.1
+  },
+  {
+    "time": 513,
+    "profit": 1951.78,
+    "carbon": 152.799
+  },
+  {
+    "time": 452,
+    "profit": 1753.95,
+    "carbon": 133.299
+  },
+  {
+    "time": 472,
+    "profit": 1823.43,
+    "carbon": 142.399
+  },
+  {
+    "time": 413,
+    "profit": 1579.79,
+    "carbon": 123.3
+  },
+  {
+    "time": 425,
+    "profit": 1659.25,
+    "carbon": 127.499
+  },
+  {
+    "time": 543,
+    "profit": 2056.44,
+    "carbon": 161.799
+  },
+  {
+    "time": 486,
+    "profit": 1872.58,
+    "carbon": 147.399
+  },
+  {
+    "time": 460,
+    "profit": 1778.56,
+    "carbon": 139.599
+  }
+]
